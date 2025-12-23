@@ -10,3 +10,5 @@ __pycache__/
 
 # macOS system files
 .DS_Store
+backend/venv/
+backend/venv/**
