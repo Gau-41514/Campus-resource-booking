@@ -3,36 +3,37 @@
 <head>
   <meta charset="UTF-8" />
   <title>Campus Resource Booking</title>
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="/style.css" />
 </head>
 <body>
 
-  <h1>Campus Resource Booking System</h1>
+<h1>Campus Resource Booking System</h1>
+<p>Book and manage campus resources easily</p>
 
-  <!-- Resources -->
-  <section>
-    <h2>Resources</h2>
-    <ul id="resourceList"></ul>
-  </section>
+<section>
+  <h2>Create Booking</h2>
 
-  <!-- Create Booking -->
-  <section>
-    <h2>Create Booking</h2>
-    <form id="bookingForm">
-      <input type="number" id="userId" placeholder="User ID" required />
-      <input type="number" id="resourceId" placeholder="Resource ID" required />
-      <input type="text" id="startTime" placeholder="Start Time (YYYY-MM-DD HH:MM)" required />
-      <input type="text" id="endTime" placeholder="End Time (YYYY-MM-DD HH:MM)" required />
-      <button type="submit">Create Booking</button>
-    </form>
-  </section>
+  <form id="bookingForm">
+    <input id="userId" placeholder="User ID" required />
+    <input id="resourceId" placeholder="Resource ID" required />
+    <input type="datetime-local" id="startTime" required />
+    <input type="datetime-local" id="endTime" required />
+    <button type="submit">Create Booking</button>
+  </form>
 
-  <!-- Bookings -->
-  <section>
-    <h2>Bookings</h2>
-    <ul id="bookingList"></ul>
-  </section>
+  <p id="message"></p>
+</section>
 
-  <script src="script.js"></script>
+<section>
+  <h2>Resources</h2>
+  <ul id="resourceList"></ul>
+</section>
+
+<section>
+  <h2>Bookings</h2>
+  <ul id="bookingList"></ul>
+</section>
+
+<script src="/script.js"></script>
 </body>
 </html>

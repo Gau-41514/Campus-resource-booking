@@ -1,14 +1,13 @@
-# Python virtual environment
-.venv/
-
-# Database file
-booking.db
-
-# Python cache
+# Python
 __pycache__/
 *.pyc
+venv/
 
-# macOS system files
+# Database
+booking.db
+
+# OS
 .DS_Store
-backend/venv/
-backend/venv/**
+
+# VS Code
+.vscode/
