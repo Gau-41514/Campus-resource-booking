@@ -19,3 +19,4 @@ A full-stack web application to manage and book campus resources such as labs, c
 ```bash
 python backend/app.py
 # -Campus-Resource-Booking-System-
+# Campus-resource-booking
